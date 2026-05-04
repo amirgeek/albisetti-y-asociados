@@ -1,139 +1,158 @@
 import './App.css'
 
-const sectors = ['Pesca', 'Industria', 'Campo']
+const capabilities = [
+  'Estrategia institucional',
+  'Representación y posicionamiento',
+  'Acompañamiento ejecutivo',
+]
 
-const offers = [
+const sectors = [
   {
-    title: 'Estrategia y posicionamiento',
-    copy: 'Decisiones, narrativa institucional y dirección con lectura real del contexto.',
+    title: 'Pesca',
+    copy: 'Contextos productivos y regulatorios que exigen lectura precisa, continuidad y criterio.',
   },
   {
-    title: 'Gestión y acompañamiento',
-    copy: 'Procesos, representación y seguimiento cercano para etapas que exigen criterio.',
+    title: 'Industria',
+    copy: 'Estructura, operación y posicionamiento para organizaciones que no pueden improvisar su presencia.',
   },
   {
-    title: 'Consultoría a medida',
-    copy: 'Intervenciones diseñadas según sector, objetivo y nivel de exposición.',
+    title: 'Campo',
+    copy: 'Visión estratégica para entornos vinculados al territorio, la producción y la decisión de largo plazo.',
   },
 ]
 
 const principles = [
-  'Discreción',
-  'Criterio',
-  'Presencia',
-  'Ejecución',
+  {
+    title: 'Claridad estratégica',
+    copy: 'Una estructura de trabajo orientada a ordenar escenarios complejos y convertir contexto en dirección.',
+  },
+  {
+    title: 'Presencia institucional',
+    copy: 'La forma comunica tanto como el fondo. La consultora trabaja ambas dimensiones con el mismo estándar.',
+  },
+  {
+    title: 'Relación de confianza',
+    copy: 'Acompañamiento cercano, criterio estable y una lógica de intervención diseñada para sostener decisiones importantes.',
+  },
 ]
 
 export default function App() {
   return (
-    <div className="lux-page">
-      <div className="lux-noise" />
-      <div className="lux-aura lux-aura--one" />
-      <div className="lux-aura lux-aura--two" />
+    <div className="pal-page">
+      <div className="pal-grid" />
+      <div className="pal-glow pal-glow--one" />
+      <div className="pal-glow pal-glow--two" />
 
-      <header className="lux-header">
-        <a href="#top" className="lux-brand">
-          <span className="lux-brand__mark">A</span>
-          <span>
+      <header className="pal-header">
+        <a href="#top" className="pal-brand" aria-label="Albisetti y Asociados">
+          <span className="pal-brand__mark">A</span>
+          <span className="pal-brand__text">
             <strong>Albisetti y Asociados</strong>
             <em>Pesca · Industria · Campo</em>
           </span>
         </a>
 
-        <nav className="lux-nav">
-          <a href="#enfoque">Enfoque</a>
+        <nav className="pal-nav">
+          <a href="#capacidades">Capacidades</a>
           <a href="#sectores">Sectores</a>
           <a href="#contacto">Contacto</a>
         </nav>
       </header>
 
       <main id="top">
-        <section className="hero">
-          <div className="hero__copy">
-            <p className="eyebrow">Consultora boutique · identidad editorial</p>
-            <h1>
-              Una firma premium para decisiones que no admiten una presencia genérica.
-            </h1>
-            <p className="hero__lede">
-              Albisetti y Asociados articula estrategia, representación y criterio institucional con una estética sobria, costosa y precisa.
+        <section className="pal-hero">
+          <div className="pal-hero__copy">
+            <p className="pal-kicker">Consultora estratégica</p>
+            <h1>Dirección, representación y criterio institucional para escenarios que requieren precisión.</h1>
+            <p className="pal-hero__lede">
+              Albisetti y Asociados trabaja sobre contextos donde la claridad, la lectura política y la consistencia en la ejecución no son opcionales.
             </p>
 
-            <div className="hero__actions">
-              <a href="#contacto" className="button button--solid">Solicitar contacto</a>
-              <a href="#enfoque" className="button button--ghost">Explorar propuesta</a>
+            <div className="pal-actions">
+              <a href="#contacto" className="pal-button pal-button--solid">
+                Solicitar contacto
+              </a>
+              <a href="#capacidades" className="pal-button pal-button--ghost">
+                Ver capacidades
+              </a>
             </div>
-
-            <ul className="hero__tags" aria-label="Sectores principales">
-              {sectors.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
           </div>
 
-          <div className="hero__visual">
-            <figure className="art-card art-card--tall">
-              <img src="/editorial-wave.svg" alt="Composición editorial institucional" />
-            </figure>
-            <figure className="art-card art-card--small">
-              <img src="/editorial-columns.svg" alt="Composición editorial estructural" />
-            </figure>
-          </div>
+          <aside className="pal-hero__rail">
+            <div className="pal-rail-card">
+              <span>Áreas</span>
+              <strong>Pesca, industria y campo</strong>
+            </div>
+            <div className="pal-rail-card">
+              <span>Enfoque</span>
+              <strong>Estrategia, representación y acompañamiento ejecutivo</strong>
+            </div>
+            <div className="pal-rail-card">
+              <span>Estándar</span>
+              <strong>Discreción, claridad y presencia institucional</strong>
+            </div>
+          </aside>
         </section>
 
-        <section id="enfoque" className="statement">
-          <div className="statement__lead">
-            <p className="eyebrow">Enfoque</p>
-            <h2>No se trata de verse serios. Se trata de sostener una forma de trabajar.</h2>
+        <section id="capacidades" className="pal-capabilities">
+          <div className="pal-section-head">
+            <p className="pal-kicker">Capacidades</p>
+            <h2>Una estructura de trabajo enfocada en sostener decisiones, ordenar contexto y representar con claridad.</h2>
           </div>
 
-          <div className="statement__body">
-            <p>
-              La propuesta de Albisetti y Asociados combina claridad estratégica, relación cercana y un estándar visual e institucional pensado para inspirar confianza desde el primer contacto.
-            </p>
-            <ul className="principles">
-              {principles.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        <section className="offers">
-          {offers.map((item) => (
-            <article key={item.title} className="offer-card">
-              <p className="offer-card__kicker">Servicio</p>
-              <h3>{item.title}</h3>
-              <p>{item.copy}</p>
-            </article>
-          ))}
-        </section>
-
-        <section id="sectores" className="sectors-band">
-          <div className="sectors-band__intro">
-            <p className="eyebrow">Sectores</p>
-            <h2>Tres entornos exigentes. Una misma lógica de fondo.</h2>
-          </div>
-
-          <div className="sector-rail">
-            {sectors.map((sector) => (
-              <article key={sector} className="sector-chip">
-                <span>{sector}</span>
+          <div className="pal-capability-list">
+            {capabilities.map((item) => (
+              <article key={item} className="pal-capability-item">
+                <span className="pal-capability-item__index" />
+                <p>{item}</p>
               </article>
             ))}
           </div>
         </section>
 
-        <section id="contacto" className="contact-block">
-          <div className="contact-block__copy">
-            <p className="eyebrow">Contacto</p>
-            <h2>Una presencia premium también necesita un punto de entrada a la altura.</h2>
+        <section id="sectores" className="pal-sectors">
+          <div className="pal-section-head pal-section-head--narrow">
+            <p className="pal-kicker">Sectores</p>
+            <h2>Tres entornos exigentes. Una misma lógica de intervención.</h2>
           </div>
 
-          <div className="contact-block__actions">
-            <a href="mailto:contacto@albisettiyasociados.com" className="button button--solid">
+          <div className="pal-sector-grid">
+            {sectors.map((sector) => (
+              <article key={sector.title} className="pal-sector-card">
+                <h3>{sector.title}</h3>
+                <p>{sector.copy}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="pal-principles">
+          <div className="pal-section-head pal-section-head--narrow">
+            <p className="pal-kicker">Principios</p>
+            <h2>Menos exposición. Más criterio.</h2>
+          </div>
+
+          <div className="pal-principles-grid">
+            {principles.map((item) => (
+              <article key={item.title} className="pal-principle-card">
+                <h3>{item.title}</h3>
+                <p>{item.copy}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="contacto" className="pal-contact">
+          <div className="pal-contact__copy">
+            <p className="pal-kicker">Contacto</p>
+            <h2>Una firma seria necesita un punto de contacto a la misma altura.</h2>
+          </div>
+
+          <div className="pal-contact__actions">
+            <a href="mailto:contacto@albisettiyasociados.com" className="pal-button pal-button--solid">
               contacto@albisettiyasociados.com
             </a>
-            <a href="https://wa.me/5490000000000" className="button button--ghost">
+            <a href="https://wa.me/5490000000000" className="pal-button pal-button--ghost">
               WhatsApp
             </a>
           </div>

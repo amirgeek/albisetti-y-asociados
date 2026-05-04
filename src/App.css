@@ -1,7 +1,6 @@
 :root {
   --deep-navy: #192330;
   --bronze: #98775e;
-  --cocoa: #3d2e24;
   --graphite: #3d4651;
   --ink: #28313a;
   --metal: #c7c1b8;
@@ -20,9 +19,9 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  background: var(--deep-navy);
+  background: #101822;
   color: var(--white-ink);
-  font-family: 'Georgia', 'Times New Roman', serif;
+  font-family: 'Segoe UI', system-ui, sans-serif;
 }
 
 a {
@@ -30,457 +29,370 @@ a {
   text-decoration: none;
 }
 
-p, h1, h2, h3, ul {
+img,
+p,
+h1,
+h2,
+h3 {
   margin: 0;
-}
-
-img {
-  display: block;
-  max-width: 100%;
 }
 
 #root {
   min-height: 100vh;
 }
 
-.lux-page {
+.pal-page {
   position: relative;
   min-height: 100vh;
   overflow: hidden;
   background:
-    radial-gradient(circle at top left, rgba(152, 119, 94, 0.12), transparent 28%),
-    radial-gradient(circle at 85% 20%, rgba(61, 70, 81, 0.22), transparent 24%),
-    linear-gradient(180deg, #131c27 0%, #192330 44%, #131c27 100%);
+    radial-gradient(circle at top right, rgba(152, 119, 94, 0.08), transparent 20%),
+    linear-gradient(180deg, #121a25 0%, #192330 42%, #111923 100%);
 }
 
-.lux-noise {
+.pal-grid {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  opacity: 0.08;
-  background-image: radial-gradient(rgba(243, 239, 234, 0.6) 0.6px, transparent 0.6px);
-  background-size: 18px 18px;
-  mask-image: linear-gradient(180deg, black 0%, transparent 100%);
+  background-image:
+    linear-gradient(rgba(243, 239, 234, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(243, 239, 234, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 92%);
 }
 
-.lux-aura {
+.pal-glow {
   position: absolute;
   border-radius: 999px;
   filter: blur(90px);
   pointer-events: none;
 }
 
-.lux-aura--one {
-  top: -8rem;
-  right: -4rem;
-  width: 20rem;
-  height: 20rem;
-  background: rgba(152, 119, 94, 0.18);
+.pal-glow--one {
+  top: -10rem;
+  right: -5rem;
+  width: 18rem;
+  height: 18rem;
+  background: rgba(152, 119, 94, 0.09);
 }
 
-.lux-aura--two {
+.pal-glow--two {
   bottom: 8rem;
   left: -6rem;
   width: 18rem;
   height: 18rem;
-  background: rgba(61, 70, 81, 0.24);
+  background: rgba(61, 70, 81, 0.18);
 }
 
-.lux-header,
-.hero,
-.statement,
-.offers,
-.sectors-band,
-.contact-block {
+.pal-header,
+.pal-hero,
+.pal-capabilities,
+.pal-sectors,
+.pal-principles,
+.pal-contact {
   position: relative;
   z-index: 2;
   width: min(1180px, calc(100% - 2rem));
   margin-inline: auto;
 }
 
-.lux-header {
+.pal-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding-top: 1.2rem;
 }
 
-.lux-brand {
+.pal-brand {
   display: inline-flex;
   align-items: center;
   gap: 0.9rem;
 }
 
-.lux-brand__mark {
-  width: 2.8rem;
-  height: 2.8rem;
+.pal-brand__mark {
+  width: 2.7rem;
+  height: 2.7rem;
   display: grid;
   place-items: center;
-  border-radius: 0.85rem;
-  border: 1px solid rgba(243, 239, 234, 0.18);
-  color: var(--bronze);
-  background: rgba(243, 239, 234, 0.03);
+  border: 1px solid rgba(243, 239, 234, 0.16);
+  border-radius: 0.2rem;
+  color: var(--white-ink);
+  font-size: 0.92rem;
+  letter-spacing: 0.16em;
 }
 
-.lux-brand strong,
-.lux-brand em {
+.pal-brand__text strong,
+.pal-brand__text em {
   display: block;
-}
-
-.lux-brand strong {
-  font-size: 1rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-.lux-brand em,
-.lux-nav a,
-.eyebrow,
-.button,
-.hero__tags li,
-.offer-card__kicker,
-.principles li {
-  font-family: 'Segoe UI', sans-serif;
-}
-
-.lux-brand em {
-  margin-top: 0.18rem;
   font-style: normal;
-  font-size: 0.72rem;
-  letter-spacing: 0.22em;
+}
+
+.pal-brand__text strong {
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(243, 239, 234, 0.56);
 }
 
-.lux-nav {
-  display: flex;
-  gap: 1.2rem;
-}
-
-.lux-nav a {
-  font-size: 0.74rem;
+.pal-brand__text em,
+.pal-nav a,
+.pal-kicker,
+.pal-button,
+.pal-rail-card span,
+.pal-capability-item p {
+  font-size: 0.76rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
+}
+
+.pal-brand__text em {
+  margin-top: 0.18rem;
+  color: rgba(243, 239, 234, 0.5);
+}
+
+.pal-nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.pal-nav a {
   color: rgba(243, 239, 234, 0.7);
 }
 
-.hero {
+.pal-hero {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(360px, 0.95fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.6fr);
   gap: clamp(1.6rem, 4vw, 4rem);
-  align-items: center;
-  padding: 4.5rem 0 3.5rem;
+  align-items: end;
+  padding: 5.2rem 0 4rem;
 }
 
-.eyebrow {
-  font-size: 0.74rem;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
+.pal-kicker {
   color: var(--bronze);
 }
 
-.hero h1 {
+.pal-hero h1,
+.pal-section-head h2,
+.pal-contact h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.pal-hero h1 {
+  max-width: 10.5ch;
   margin-top: 1rem;
-  max-width: 10ch;
-  font-size: clamp(3.4rem, 7vw, 6.6rem);
+  font-size: clamp(3.4rem, 6.9vw, 6.4rem);
   line-height: 0.93;
   letter-spacing: -0.06em;
+  font-weight: 500;
 }
 
-.hero__lede,
-.statement__body p,
-.offer-card p {
-  font-family: 'Segoe UI', sans-serif;
-}
-
-.hero__lede {
-  max-width: 33rem;
+.pal-hero__lede,
+.pal-sector-card p,
+.pal-principle-card p {
+  max-width: 38rem;
   margin-top: 1.35rem;
-  font-size: 1.06rem;
+  font-size: 1.04rem;
   line-height: 1.75;
-  color: rgba(243, 239, 234, 0.74);
+  color: rgba(243, 239, 234, 0.72);
 }
 
-.hero__actions,
-.contact-block__actions {
+.pal-actions,
+.pal-contact__actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
-  margin-top: 1.75rem;
+  margin-top: 1.8rem;
 }
 
-.button {
+.pal-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 3.25rem;
+  min-height: 3.2rem;
   padding: 0 1.25rem;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease, color 180ms ease, box-shadow 180ms ease;
+  border-radius: 0.2rem;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
 }
 
-.button:hover {
+.pal-button:hover {
   transform: translateY(-1px);
 }
 
-.button--solid {
-  background: linear-gradient(135deg, var(--bronze), color-mix(in oklab, var(--bronze) 74%, white));
-  color: var(--white-ink);
-  box-shadow: 0 18px 44px rgba(152, 119, 94, 0.22);
+.pal-button--solid {
+  background: var(--white-ink);
+  color: #111923;
 }
 
-.button--ghost {
+.pal-button--ghost {
   border: 1px solid rgba(243, 239, 234, 0.16);
-  background: rgba(243, 239, 234, 0.03);
+  color: var(--white-ink);
 }
 
-.hero__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  padding: 0;
-  margin-top: 1.8rem;
-  list-style: none;
-}
-
-.hero__tags li {
-  padding: 0.65rem 0.8rem;
-  border-radius: 999px;
-  border: 1px solid rgba(243, 239, 234, 0.12);
-  font-size: 0.72rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: rgba(243, 239, 234, 0.72);
-}
-
-.hero__visual {
+.pal-hero__rail {
   display: grid;
-  grid-template-columns: 1fr 0.78fr;
-  gap: 1rem;
-  align-items: end;
-}
-
-.art-card {
-  overflow: hidden;
-  border-radius: 1.8rem;
-  border: 1px solid rgba(243, 239, 234, 0.12);
-  background: rgba(243, 239, 234, 0.03);
-  box-shadow: 0 26px 64px rgba(8, 13, 18, 0.32);
-}
-
-.art-card--tall {
-  min-height: 37rem;
-}
-
-.art-card--small {
-  min-height: 26rem;
-  transform: translateY(3rem);
-}
-
-.art-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.statement {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: 2rem;
-  align-items: start;
-  padding: 2rem 0 3rem;
-}
-
-.statement h2,
-.sectors-band h2,
-.contact-block h2 {
-  font-size: clamp(2.2rem, 4.2vw, 4.1rem);
-  line-height: 0.98;
-  letter-spacing: -0.05em;
-}
-
-.statement__body p {
-  max-width: 40rem;
-  font-size: 1rem;
-  line-height: 1.8;
-  color: rgba(243, 239, 234, 0.72);
-}
-
-.principles {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-  list-style: none;
-  padding: 0;
-  margin-top: 1.3rem;
-}
-
-.principles li {
-  padding: 0.7rem 0.95rem;
-  border-radius: 0.95rem;
-  background: rgba(243, 239, 234, 0.05);
-  border: 1px solid rgba(243, 239, 234, 0.1);
-  font-size: 0.74rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-
-.offers {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  padding-bottom: 3.4rem;
-}
-
-.offer-card,
-.contact-block,
-.sectors-band {
-  border: 1px solid rgba(243, 239, 234, 0.1);
-  background: linear-gradient(180deg, rgba(243, 239, 234, 0.04), rgba(243, 239, 234, 0.015));
-  box-shadow: 0 26px 64px rgba(8, 13, 18, 0.24);
-}
-
-.offer-card {
-  padding: 1.35rem;
-  border-radius: 1.4rem;
-}
-
-.offer-card__kicker {
-  font-size: 0.66rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--bronze);
-}
-
-.offer-card h3 {
-  margin-top: 0.9rem;
-  font-size: 1.72rem;
-  line-height: 1.05;
-}
-
-.offer-card p:last-child {
-  margin-top: 0.85rem;
-  font-size: 0.98rem;
-  line-height: 1.7;
-  color: rgba(243, 239, 234, 0.68);
-}
-
-.sectors-band {
-  display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: 1.4rem;
-  align-items: center;
-  padding: 1.5rem;
-  border-radius: 1.8rem;
-}
-
-.sector-rail {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.85rem;
 }
 
-.sector-chip {
-  min-height: 10rem;
-  display: flex;
-  align-items: end;
-  padding: 1rem;
-  border-radius: 1.2rem;
+.pal-rail-card,
+.pal-capability-item,
+.pal-sector-card,
+.pal-principle-card,
+.pal-contact {
   border: 1px solid rgba(243, 239, 234, 0.1);
-  background:
-    linear-gradient(180deg, rgba(243, 239, 234, 0.02), rgba(243, 239, 234, 0.04)),
-    linear-gradient(135deg, rgba(152, 119, 94, 0.16), rgba(25, 35, 48, 0));
+  background: linear-gradient(180deg, rgba(243, 239, 234, 0.03), rgba(243, 239, 234, 0.012));
 }
 
-.sector-chip span {
-  font-size: 1.5rem;
+.pal-rail-card {
+  padding: 1rem;
+  min-height: 8.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.contact-block {
+.pal-rail-card span {
+  color: rgba(243, 239, 234, 0.44);
+}
+
+.pal-rail-card strong {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.3rem;
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+.pal-capabilities,
+.pal-sectors,
+.pal-principles {
+  padding-bottom: 3.6rem;
+}
+
+.pal-section-head {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.pal-section-head h2 {
+  max-width: 14ch;
+  font-size: clamp(2.2rem, 4vw, 4rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+  font-weight: 500;
+}
+
+.pal-section-head--narrow h2 {
+  max-width: 12ch;
+}
+
+.pal-capability-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+}
+
+.pal-capability-item {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem;
+  min-height: 5rem;
+}
+
+.pal-capability-item__index {
+  width: 0.7rem;
+  height: 0.7rem;
+  background: var(--bronze);
+}
+
+.pal-capability-item p {
+  color: rgba(243, 239, 234, 0.82);
+}
+
+.pal-sector-grid,
+.pal-principles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+}
+
+.pal-sector-card,
+.pal-principle-card {
+  padding: 1.25rem;
+  min-height: 16rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pal-sector-card h3,
+.pal-principle-card h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.7rem;
+  line-height: 1.05;
+  font-weight: 500;
+}
+
+.pal-contact {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 1.5rem;
   align-items: end;
-  margin: 3.4rem auto 4rem;
-  padding: 1.7rem;
-  border-radius: 1.8rem;
+  margin: 0 auto 4rem;
+  padding: 1.5rem;
 }
 
-.contact-block__copy h2 {
+.pal-contact h2 {
   max-width: 12ch;
-  margin-top: 0.85rem;
+  margin-top: 0.9rem;
+  font-size: clamp(2rem, 3.6vw, 3.3rem);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-weight: 500;
 }
 
 @media (max-width: 1020px) {
-  .hero,
-  .statement,
-  .sectors-band,
-  .contact-block {
+  .pal-hero,
+  .pal-contact {
     grid-template-columns: 1fr;
   }
 
-  .offers,
-  .sector-rail {
+  .pal-capability-list,
+  .pal-sector-grid,
+  .pal-principles-grid {
     grid-template-columns: 1fr;
-  }
-
-  .hero__visual {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .art-card--small {
-    transform: none;
   }
 }
 
 @media (max-width: 720px) {
-  .lux-header {
+  .pal-header {
     flex-direction: column;
     align-items: start;
     gap: 1rem;
   }
 
-  .lux-nav {
+  .pal-nav {
     flex-wrap: wrap;
     gap: 0.9rem;
   }
 
-  .hero {
-    padding: 3.2rem 0 2.6rem;
+  .pal-hero {
+    padding: 3.6rem 0 3rem;
   }
 
-  .hero h1 {
+  .pal-hero h1,
+  .pal-section-head h2,
+  .pal-contact h2 {
     max-width: none;
-    font-size: clamp(2.8rem, 12vw, 4.4rem);
   }
 
-  .hero__visual {
-    grid-template-columns: 1fr;
-  }
-
-  .art-card--tall,
-  .art-card--small {
-    min-height: auto;
-  }
-
-  .button,
-  .hero__actions .button,
-  .contact-block__actions .button {
-    width: 100%;
-  }
-
-  .hero__actions,
-  .contact-block__actions {
+  .pal-actions,
+  .pal-contact__actions {
     flex-direction: column;
   }
 
-  .statement,
-  .offers,
-  .sectors-band,
-  .contact-block {
-    padding-bottom: 0;
+  .pal-button {
+    width: 100%;
   }
 }
