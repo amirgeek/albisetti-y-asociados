@@ -1,0 +1,15 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1400" fill="#192330"/>
+  <rect x="72" y="72" width="1056" height="1256" rx="28" stroke="#B7AEA4" stroke-opacity="0.22"/>
+  <path d="M123 1030C260 880 404 799 560 785C719 770 842 818 1067 673V1328H123V1030Z" fill="#98775E" fill-opacity="0.18"/>
+  <path d="M100 940C236 834 393 700 586 664C780 629 956 723 1098 631" stroke="#F3EFEA" stroke-opacity="0.85" stroke-width="2"/>
+  <path d="M100 1004C247 902 390 790 589 751C776 715 933 777 1096 705" stroke="#C7C1B8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <circle cx="888" cy="310" r="190" fill="#3D2E24"/>
+  <circle cx="888" cy="310" r="126" stroke="#F3EFEA" stroke-opacity="0.6"/>
+  <path d="M300 250H805" stroke="#F3EFEA" stroke-opacity="0.14"/>
+  <path d="M300 290H742" stroke="#F3EFEA" stroke-opacity="0.14"/>
+  <path d="M300 330H690" stroke="#F3EFEA" stroke-opacity="0.14"/>
+  <text x="300" y="520" fill="#F3EFEA" fill-opacity="0.92" font-size="118" font-family="Georgia, serif" letter-spacing="-5">Presencia</text>
+  <text x="300" y="620" fill="#98775E" font-size="52" font-family="Georgia, serif" font-style="italic">institucional con profundidad</text>
+  <text x="300" y="1116" fill="#F3EFEA" fill-opacity="0.45" font-size="22" font-family="Arial, sans-serif" letter-spacing="6">PESCA · INDUSTRIA · CAMPO</text>
+</svg>

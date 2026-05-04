@@ -1,0 +1,14 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1400" fill="#3D2E24"/>
+  <rect x="70" y="70" width="1060" height="1260" rx="28" fill="#192330"/>
+  <rect x="70" y="70" width="1060" height="1260" rx="28" stroke="#B7AEA4" stroke-opacity="0.22"/>
+  <rect x="180" y="220" width="110" height="820" fill="#F3EFEA" fill-opacity="0.06"/>
+  <rect x="320" y="220" width="110" height="820" fill="#F3EFEA" fill-opacity="0.11"/>
+  <rect x="460" y="220" width="110" height="820" fill="#98775E" fill-opacity="0.58"/>
+  <rect x="600" y="220" width="110" height="820" fill="#F3EFEA" fill-opacity="0.11"/>
+  <rect x="740" y="220" width="110" height="820" fill="#F3EFEA" fill-opacity="0.06"/>
+  <path d="M180 1089H850" stroke="#F3EFEA" stroke-opacity="0.4"/>
+  <text x="180" y="170" fill="#F3EFEA" fill-opacity="0.48" font-size="26" font-family="Arial, sans-serif" letter-spacing="8">ESTRUCTURA · ORDEN · RESPALDO</text>
+  <text x="176" y="1188" fill="#F3EFEA" fill-opacity="0.92" font-size="102" font-family="Georgia, serif" letter-spacing="-4">Boutique</text>
+  <text x="180" y="1264" fill="#C7C1B8" font-size="42" font-family="Georgia, serif" font-style="italic">consulting with editorial discipline</text>
+</svg>

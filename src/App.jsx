@@ -1,189 +1,141 @@
 import './App.css'
 
-const sectors = [
-  {
-    name: 'Pesca',
-    description:
-      'Acompañamiento estratégico y técnico para operaciones que necesitan lectura territorial, criterio y ejecución seria.',
-  },
-  {
-    name: 'Industria',
-    description:
-      'Procesos, gestión y desarrollo con una mirada clara sobre estructura, operación y crecimiento sostenible.',
-  },
-  {
-    name: 'Campo',
-    description:
-      'Visión integral para negocios vinculados al territorio, la producción y la toma de decisiones de largo plazo.',
-  },
-]
+const sectors = ['Pesca', 'Industria', 'Campo']
 
-const services = [
-  'Asesoramiento estratégico',
-  'Desarrollo y posicionamiento institucional',
-  'Acompañamiento en procesos y gestión',
-  'Construcción de relaciones y representación',
-  'Comunicación corporativa y de marca',
-  'Consultoría a medida según contexto y sector',
+const offers = [
+  {
+    title: 'Estrategia y posicionamiento',
+    copy: 'Decisiones, narrativa institucional y dirección con lectura real del contexto.',
+  },
+  {
+    title: 'Gestión y acompañamiento',
+    copy: 'Procesos, representación y seguimiento cercano para etapas que exigen criterio.',
+  },
+  {
+    title: 'Consultoría a medida',
+    copy: 'Intervenciones diseñadas según sector, objetivo y nivel de exposición.',
+  },
 ]
 
 const principles = [
-  {
-    title: 'Criterio antes que ruido',
-    copy: 'Una consultora que prioriza claridad, lectura del contexto y decisiones bien fundamentadas por encima de la grandilocuencia.',
-  },
-  {
-    title: 'Relación cercana, estándar alto',
-    copy: 'Trabajo personalizado, seguimiento real y una forma de vincularse que combina sobriedad, presencia y confianza.',
-  },
-  {
-    title: 'Una identidad con peso institucional',
-    copy: 'La marca no busca parecer moderna porque sí: busca transmitir solidez, oficio y consistencia en cada punto de contacto.',
-  },
+  'Discreción',
+  'Criterio',
+  'Presencia',
+  'Ejecución',
 ]
 
 export default function App() {
   return (
-    <div className="page-shell">
-      <div className="page-aura page-aura--navy" />
-      <div className="page-aura page-aura--bronze" />
-      <div className="page-grid" />
+    <div className="lux-page">
+      <div className="lux-noise" />
+      <div className="lux-aura lux-aura--one" />
+      <div className="lux-aura lux-aura--two" />
 
-      <header className="site-header">
-        <div className="brand-lockup">
-          <div className="brand-mark">A</div>
-          <div>
-            <p className="brand-name">Albisetti y Asociados</p>
-            <p className="brand-meta">Pesca · Industria · Campo</p>
-          </div>
-        </div>
-
-        <a href="#contacto" className="header-cta">
-          Contacto
+      <header className="lux-header">
+        <a href="#top" className="lux-brand">
+          <span className="lux-brand__mark">A</span>
+          <span>
+            <strong>Albisetti y Asociados</strong>
+            <em>Pesca · Industria · Campo</em>
+          </span>
         </a>
+
+        <nav className="lux-nav">
+          <a href="#enfoque">Enfoque</a>
+          <a href="#sectores">Sectores</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
       </header>
 
-      <main>
-        <section className="hero-section">
-          <div className="hero-copy">
-            <p className="eyebrow">Consultora · Propuesta 2026</p>
+      <main id="top">
+        <section className="hero">
+          <div className="hero__copy">
+            <p className="eyebrow">Consultora boutique · identidad editorial</p>
             <h1>
-              Una presencia <span>sobria, editorial</span> y preparada para acompañar decisiones importantes.
+              Una firma premium para decisiones que no admiten una presencia genérica.
             </h1>
-            <p className="hero-text">
-              Albisetti y Asociados articula estrategia, criterio y acompañamiento profesional para organizaciones y proyectos vinculados a pesca, industria y campo.
+            <p className="hero__lede">
+              Albisetti y Asociados articula estrategia, representación y criterio institucional con una estética sobria, costosa y precisa.
             </p>
 
-            <div className="hero-actions">
-              <a href="#contacto" className="button button--primary">
-                Solicitar una consulta
-              </a>
-              <a href="#servicios" className="button button--ghost">
-                Ver servicios
-              </a>
+            <div className="hero__actions">
+              <a href="#contacto" className="button button--solid">Solicitar contacto</a>
+              <a href="#enfoque" className="button button--ghost">Explorar propuesta</a>
             </div>
+
+            <ul className="hero__tags" aria-label="Sectores principales">
+              {sectors.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
           </div>
 
-          <aside className="hero-panel">
-            <div className="panel-topline">Sistema de trabajo</div>
-            <div className="panel-divider" />
-            <div className="panel-block">
-              <span>Enfoque</span>
-              <strong>Consultoría estratégica y acompañamiento a medida</strong>
-            </div>
-            <div className="panel-block">
-              <span>Sectores</span>
-              <strong>Pesca · Industria · Campo</strong>
-            </div>
-            <div className="panel-block">
-              <span>Tono</span>
-              <strong>Institucional, cálido y editorial</strong>
-            </div>
-          </aside>
+          <div className="hero__visual">
+            <figure className="art-card art-card--tall">
+              <img src="/editorial-wave.svg" alt="Composición editorial institucional" />
+            </figure>
+            <figure className="art-card art-card--small">
+              <img src="/editorial-columns.svg" alt="Composición editorial estructural" />
+            </figure>
+          </div>
         </section>
 
-        <section className="intro-section">
-          <div className="section-heading">
-            <p className="eyebrow">Quiénes son</p>
-            <h2>Una consultora que construye confianza desde la forma y desde el fondo.</h2>
+        <section id="enfoque" className="statement">
+          <div className="statement__lead">
+            <p className="eyebrow">Enfoque</p>
+            <h2>No se trata de verse serios. Se trata de sostener una forma de trabajar.</h2>
           </div>
 
-          <div className="intro-layout">
-            <p className="intro-lead">
-              La propuesta de Albisetti y Asociados no se apoya en promesas vacías ni en una estética corporativa genérica. Se apoya en una manera de trabajar: cercana, seria, clara y con lectura real de cada contexto.
+          <div className="statement__body">
+            <p>
+              La propuesta de Albisetti y Asociados combina claridad estratégica, relación cercana y un estándar visual e institucional pensado para inspirar confianza desde el primer contacto.
             </p>
-
-            <div className="intro-note">
-              <p>
-                El nuevo lenguaje visual toma esa lógica y la traduce en una presencia más sólida: fondos profundos, acentos bronce, tipografía con autoridad y una composición pensada para transmitir criterio antes que artificio.
-              </p>
-            </div>
+            <ul className="principles">
+              {principles.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
           </div>
         </section>
 
-        <section id="servicios" className="services-section">
-          <div className="section-heading section-heading--compact">
-            <p className="eyebrow">Servicios</p>
-            <h2>Un marco de trabajo flexible para necesidades distintas, con el mismo estándar de fondo.</h2>
-          </div>
-
-          <div className="services-grid">
-            {services.map((service) => (
-              <article key={service} className="service-item">
-                <span className="service-index">•</span>
-                <p>{service}</p>
-              </article>
-            ))}
-          </div>
+        <section className="offers">
+          {offers.map((item) => (
+            <article key={item.title} className="offer-card">
+              <p className="offer-card__kicker">Servicio</p>
+              <h3>{item.title}</h3>
+              <p>{item.copy}</p>
+            </article>
+          ))}
         </section>
 
-        <section className="sectors-section">
-          <div className="section-heading section-heading--compact">
+        <section id="sectores" className="sectors-band">
+          <div className="sectors-band__intro">
             <p className="eyebrow">Sectores</p>
-            <h2>Tres entornos distintos. Una misma forma de leer, ordenar y acompañar.</h2>
+            <h2>Tres entornos exigentes. Una misma lógica de fondo.</h2>
           </div>
 
-          <div className="sector-cards">
+          <div className="sector-rail">
             {sectors.map((sector) => (
-              <article key={sector.name} className="sector-card">
-                <p className="sector-name">{sector.name}</p>
-                <p className="sector-description">{sector.description}</p>
+              <article key={sector} className="sector-chip">
+                <span>{sector}</span>
               </article>
             ))}
           </div>
         </section>
 
-        <section className="principles-section">
-          <div className="section-heading section-heading--compact">
-            <p className="eyebrow">Diferenciales</p>
-            <h2>La diferencia no está en decir más. Está en sostener mejor.</h2>
+        <section id="contacto" className="contact-block">
+          <div className="contact-block__copy">
+            <p className="eyebrow">Contacto</p>
+            <h2>Una presencia premium también necesita un punto de entrada a la altura.</h2>
           </div>
 
-          <div className="principles-list">
-            {principles.map((item) => (
-              <article key={item.title} className="principle-item">
-                <h3>{item.title}</h3>
-                <p>{item.copy}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section id="contacto" className="contact-section">
-          <div className="contact-card">
-            <div>
-              <p className="eyebrow">Contacto</p>
-              <h2>Si querés presentar la consultora con una presencia más sólida, este es un buen punto de partida.</h2>
-            </div>
-
-            <div className="contact-actions">
-              <a href="mailto:contacto@albisettiyasociados.com" className="button button--primary">
-                contacto@albisettiyasociados.com
-              </a>
-              <a href="https://wa.me/5490000000000" className="button button--ghost">
-                WhatsApp
-              </a>
-            </div>
+          <div className="contact-block__actions">
+            <a href="mailto:contacto@albisettiyasociados.com" className="button button--solid">
+              contacto@albisettiyasociados.com
+            </a>
+            <a href="https://wa.me/5490000000000" className="button button--ghost">
+              WhatsApp
+            </a>
           </div>
         </section>
       </main>
